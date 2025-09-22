@@ -1,0 +1,47 @@
+# Waypoints Configuration for Behavior Tree Bot
+# Adjust these coordinates according to your map
+
+waypoints:
+  # Position 1 - Front right
+  - name: "position_1"
+    x: 2.0      # meters from origin
+    y: 1.0      # meters from origin  
+    z: 0.0      # height (usually 0 for ground robots)
+    yaw: 0.0    # orientation in radians (0 = facing forward)
+    
+  # Position 2 - Back left  
+  - name: "position_2"
+    x: -2.0
+    y: 2.0
+    z: 0.0
+    yaw: 1.57   # 90 degrees (facing left)
+    
+  # Position 3 - Back right
+  - name: "position_3"
+    x: -1.0
+    y: -2.0
+    z: 0.0
+    yaw: 3.14   # 180 degrees (facing backward)
+    
+  # Position 4 - Front left
+  - name: "position_4"
+    x: 3.0
+    y: -1.0
+    z: 0.0
+    yaw: -1.57  # -90 degrees (facing right)
+    
+  # Origin - Return home position
+  - name: "origin"
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+
+# Wait time at each position (seconds)
+wait_time: 60
+
+# Notes:
+# - Coordinates are in meters relative to map origin
+# - Yaw angles are in radians: 0=forward, 1.57=left, 3.14=back, -1.57=right
+# - Make sure all positions are accessible on your map
+# - Avoid obstacles and walls when setting coordinates

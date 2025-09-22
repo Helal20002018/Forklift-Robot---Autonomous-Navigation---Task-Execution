@@ -1,0 +1,8 @@
+source;share/fork_bot/hook/cmake_prefix_path.ps1
+source;share/fork_bot/hook/cmake_prefix_path.dsv
+source;share/fork_bot/hook/cmake_prefix_path.sh
+source;share/fork_bot/local_setup.bash
+source;share/fork_bot/local_setup.dsv
+source;share/fork_bot/local_setup.ps1
+source;share/fork_bot/local_setup.sh
+source;share/fork_bot/local_setup.zsh

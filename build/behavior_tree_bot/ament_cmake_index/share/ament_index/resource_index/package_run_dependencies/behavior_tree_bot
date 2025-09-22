@@ -1,0 +1,1 @@
+rclpy;geometry_msgs;nav2_msgs;std_msgs;action_msgs;tf2_ros;tf2_geometry_msgs;nav2_behavior_tree;nav2_bt_navigator;nav2_common;nav2_core;nav2_util;launch;launch_ros;lifecycle_msgs;python3-scipy;python3-numpy;python3-yaml;python3-tf-transformations;rviz2;rqt_console;ament_lint_auto;ament_lint_common;ament_copyright;ament_flake8;ament_pep257;ament_xmllint

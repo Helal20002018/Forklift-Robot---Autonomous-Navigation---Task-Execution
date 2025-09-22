@@ -1,0 +1,43 @@
+Built target ament_cmake_python_copy_behavior_tree_bot_setup
+Built target ament_cmake_python_copy_behavior_tree_bot
+running egg_info
+writing behavior_tree_bot.egg-info/PKG-INFO
+writing dependency_links to behavior_tree_bot.egg-info/dependency_links.txt
+writing top-level names to behavior_tree_bot.egg-info/top_level.txt
+reading manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+writing manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_behavior_tree_bot_egg
+-- Install configuration: ""
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.sh
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.dsv
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/top_level.txt
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/behavior_tree_node.py
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/__init__.py
+Listing '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot'...
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/behavior_tree_bot/behavior_tree_node.py
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch/behavior_tree.launch.py
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config/waypoints.yaml
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/package_run_dependencies/behavior_tree_bot
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/parent_prefix_path/behavior_tree_bot
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.sh
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.sh
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.dsv
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.bash
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.sh
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.zsh
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig.cmake
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig-version.cmake
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml

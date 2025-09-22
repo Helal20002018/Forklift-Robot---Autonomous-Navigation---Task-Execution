@@ -1,0 +1,26 @@
+# positions.yaml (create this file)
+waypoints:
+  origin:
+    x: -4.57
+    y: -10.0
+    theta: 0.0
+  
+  position_1:
+    x: -2.0
+    y: -8.0
+    theta: 0.0
+  
+  position_2:
+    x: 0.0
+    y: -6.0
+    theta: 1.57  # 90 degrees
+  
+  position_3:
+    x: 2.0
+    y: -8.0
+    theta: 3.14  # 180 degrees
+  
+  position_4:
+    x: 0.0
+    y: -12.0
+    theta: -1.57  # -90 degrees

@@ -1,0 +1,78 @@
+[0.017s] Invoking command in '/home/helal/fork_bot/build/behavior_tree_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/helal/fork_bot/src/behavior_tree_bot -DCMAKE_INSTALL_PREFIX=/home/helal/fork_bot/install/behavior_tree_bot
+[0.082s] -- The C compiler identification is GNU 13.3.0
+[0.137s] -- The CXX compiler identification is GNU 13.3.0
+[0.155s] -- Detecting C compiler ABI info
+[0.233s] -- Detecting C compiler ABI info - done
+[0.242s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.242s] -- Detecting C compile features
+[0.243s] -- Detecting C compile features - done
+[0.251s] -- Detecting CXX compiler ABI info
+[0.338s] -- Detecting CXX compiler ABI info - done
+[0.347s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.347s] -- Detecting CXX compile features
+[0.348s] -- Detecting CXX compile features - done
+[0.365s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.521s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.660s] -- Found rclpy: 7.1.4 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.767s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.941s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.944s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.944s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.945s] -- Added test 'lint_cmake' to check CMake code style
+[0.947s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.948s] -- Added test 'xmllint' to check XML markup files
+[0.951s] -- Configuring done (0.9s)
+[0.956s] -- Generating done (0.0s)
+[0.959s] -- Build files have been written to: /home/helal/fork_bot/build/behavior_tree_bot
+[0.964s] Invoked command in '/home/helal/fork_bot/build/behavior_tree_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/helal/fork_bot/src/behavior_tree_bot -DCMAKE_INSTALL_PREFIX=/home/helal/fork_bot/install/behavior_tree_bot
+[0.965s] Invoking command in '/home/helal/fork_bot/build/behavior_tree_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/helal/fork_bot/build/behavior_tree_bot -- -j12 -l12
+[1.018s] Built target ament_cmake_python_copy_behavior_tree_bot_setup
+[1.018s] Built target ament_cmake_python_copy_behavior_tree_bot
+[1.282s] running egg_info
+[1.283s] creating behavior_tree_bot.egg-info
+[1.310s] writing behavior_tree_bot.egg-info/PKG-INFO
+[1.310s] writing dependency_links to behavior_tree_bot.egg-info/dependency_links.txt
+[1.310s] writing top-level names to behavior_tree_bot.egg-info/top_level.txt
+[1.310s] writing manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+[1.392s] reading manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+[1.392s] writing manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+[1.418s] Built target ament_cmake_python_build_behavior_tree_bot_egg
+[1.427s] Invoked command in '/home/helal/fork_bot/build/behavior_tree_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/helal/fork_bot/build/behavior_tree_bot -- -j12 -l12
+[1.436s] Invoking command in '/home/helal/fork_bot/build/behavior_tree_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/helal/fork_bot/build/behavior_tree_bot
+[1.444s] -- Install configuration: ""
+[1.444s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.sh
+[1.444s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.dsv
+[1.444s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info
+[1.444s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/SOURCES.txt
+[1.444s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/PKG-INFO
+[1.444s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/dependency_links.txt
+[1.445s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/top_level.txt
+[1.445s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot
+[1.445s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/behavior_tree_node.py
+[1.445s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/__init__.py
+[1.484s] Listing '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot'...
+[1.484s] Compiling '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/__init__.py'...
+[1.484s] Compiling '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/behavior_tree_node.py'...
+[1.489s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/behavior_tree_bot/behavior_tree_node.py
+[1.489s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch/behavior_tree.launch.py
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config/waypoints.yaml
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/package_run_dependencies/behavior_tree_bot
+[1.490s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/parent_prefix_path/behavior_tree_bot
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.sh
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.dsv
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.sh
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.dsv
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.bash
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.sh
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.zsh
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.dsv
+[1.491s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.dsv
+[1.492s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+[1.492s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig.cmake
+[1.492s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig-version.cmake
+[1.492s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml
+[1.493s] Invoked command in '/home/helal/fork_bot/build/behavior_tree_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/helal/fork_bot/build/behavior_tree_bot

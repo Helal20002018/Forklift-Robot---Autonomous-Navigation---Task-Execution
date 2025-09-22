@@ -1,0 +1,72 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclpy: 7.1.4 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/helal/fork_bot/build/behavior_tree_bot
+Built target ament_cmake_python_copy_behavior_tree_bot_setup
+Built target ament_cmake_python_copy_behavior_tree_bot
+running egg_info
+creating behavior_tree_bot.egg-info
+writing behavior_tree_bot.egg-info/PKG-INFO
+writing dependency_links to behavior_tree_bot.egg-info/dependency_links.txt
+writing top-level names to behavior_tree_bot.egg-info/top_level.txt
+writing manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+reading manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+writing manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_behavior_tree_bot_egg
+-- Install configuration: ""
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.sh
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/behavior_tree_node.py
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/__init__.py
+Listing '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot'...
+Compiling '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/__init__.py'...
+Compiling '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/behavior_tree_node.py'...
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/behavior_tree_bot/behavior_tree_node.py
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch/behavior_tree.launch.py
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config/waypoints.yaml
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/package_run_dependencies/behavior_tree_bot
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/parent_prefix_path/behavior_tree_bot
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.sh
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.sh
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.bash
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.sh
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.zsh
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.dsv
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig.cmake
+-- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig-version.cmake
+-- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml

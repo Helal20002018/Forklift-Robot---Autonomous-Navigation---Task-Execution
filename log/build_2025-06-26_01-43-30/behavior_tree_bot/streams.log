@@ -1,0 +1,47 @@
+[0.016s] Invoking command in '/home/helal/fork_bot/build/behavior_tree_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/helal/fork_bot/build/behavior_tree_bot -- -j12 -l12
+[0.070s] Built target ament_cmake_python_copy_behavior_tree_bot_setup
+[0.071s] Built target ament_cmake_python_copy_behavior_tree_bot
+[0.322s] running egg_info
+[0.346s] writing behavior_tree_bot.egg-info/PKG-INFO
+[0.346s] writing dependency_links to behavior_tree_bot.egg-info/dependency_links.txt
+[0.346s] writing top-level names to behavior_tree_bot.egg-info/top_level.txt
+[0.416s] reading manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+[0.416s] writing manifest file 'behavior_tree_bot.egg-info/SOURCES.txt'
+[0.437s] Built target ament_cmake_python_build_behavior_tree_bot_egg
+[0.445s] Invoked command in '/home/helal/fork_bot/build/behavior_tree_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/helal/fork_bot/build/behavior_tree_bot -- -j12 -l12
+[0.446s] Invoking command in '/home/helal/fork_bot/build/behavior_tree_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/helal/fork_bot/build/behavior_tree_bot
+[0.452s] -- Install configuration: ""
+[0.452s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.sh
+[0.452s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/pythonpath.dsv
+[0.452s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info
+[0.452s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/SOURCES.txt
+[0.452s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/PKG-INFO
+[0.452s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/dependency_links.txt
+[0.452s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot-1.0.0-py3.12.egg-info/top_level.txt
+[0.452s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot
+[0.452s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/behavior_tree_node.py
+[0.453s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot/__init__.py
+[0.480s] Listing '/home/helal/fork_bot/install/behavior_tree_bot/lib/python3.12/site-packages/behavior_tree_bot'...
+[0.484s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/lib/behavior_tree_bot/behavior_tree_node.py
+[0.484s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch
+[0.484s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/launch/behavior_tree.launch.py
+[0.484s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config
+[0.484s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/config/waypoints.yaml
+[0.485s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/package_run_dependencies/behavior_tree_bot
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/parent_prefix_path/behavior_tree_bot
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.sh
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/ament_prefix_path.dsv
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.sh
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/environment/path.dsv
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.bash
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.sh
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.zsh
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/local_setup.dsv
+[0.485s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.dsv
+[0.486s] -- Installing: /home/helal/fork_bot/install/behavior_tree_bot/share/ament_index/resource_index/packages/behavior_tree_bot
+[0.486s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig.cmake
+[0.486s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/cmake/behavior_tree_botConfig-version.cmake
+[0.486s] -- Up-to-date: /home/helal/fork_bot/install/behavior_tree_bot/share/behavior_tree_bot/package.xml
+[0.487s] Invoked command in '/home/helal/fork_bot/build/behavior_tree_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/helal/project_ws/install/robot_exploration:/home/helal/fork_bot/install/robot_exploration:/home/helal/fork_bot/install/fork_bot_real:/home/helal/fork_bot/install/arduino_interface:/home/helal/car_nav2-main/install/robot_exploration:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/helal/fork_bot/build/behavior_tree_bot
